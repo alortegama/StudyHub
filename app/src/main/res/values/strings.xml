@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">StudyHub</string>
+
+    <string name="tab_tasks">Tasques</string>
+    <string name="tab_notes">Apunts</string>
+    <string name="tab_exams">Exàmens</string>
+
+    <string name="empty_title">No hi ha elements</string>
+    <string name="empty_subtitle">Afegeix el primer element quan vulguis</string>
+
+    <string name="cd_done">Marcar com fet</string>
+    <string name="cd_favorite">Marcar com favorit</string>
+    <string name="cd_add">Afegir</string>
+
+    <string name="ready">Preparat</string>
+
+    <string name="title">Títol</string>
+    <string name="description">Descripció</string>
+    <string name="due_date_hint">Data límit (ex: 2026–01–10)</string>
+    <string name="priority_hint">Prioritat (ex: Alta)</string>
+</resources>
